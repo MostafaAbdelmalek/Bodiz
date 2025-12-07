@@ -1,0 +1,17 @@
+{%- if se_stts.h_icon == 'uploaded' -%}
+  {%- assign m_src = se_stts.menu_icon_image -%}
+  {%- if m_src != blank -%}
+    <a href="{{ routes.root_url }}" data-menu-drawer data-drawer-options='{ "id":"#t4s-menu-drawer" }' class="t4s-push-menu-btn {{ push_menu }} t4s-lh-1 t4s-d-flex t4s-align-items-center">
+      {%- if m_src contains 'http' -%}
+        <img class="t4s-menu-icon t4s-uploaded-icon" src="{{ m_src }}" alt="Menu" loading="lazy" decoding="async" onerror="this.remove(); this.nextElementSibling.style.display='inline-block'">
+      {%- else -%}
+        <img class="t4s-menu-icon t4s-uploaded-icon" src="{{ m_src | image_url: width: 60 }}" alt="Menu" loading="lazy" decoding="async" onerror="this.remove(); this.nextElementSibling.style.display='inline-block'">
+      {%- endif -%}
+      <svg xmlns="http://www.w3.org/2000/svg" width="30" height="16" viewBox="0 0 30 16" fill="currentColor" style="display:none"><rect width="30" height="1.5"></rect><rect y="7" width="20" height="1.5"></rect><rect y="14" width="30" height="1.5"></rect></svg>
+    </a>
+  {%- else -%}
+    <a href="{{ routes.root_url }}" data-menu-drawer data-drawer-options='{ "id":"#t4s-menu-drawer" }' class="t4s-push-menu-btn {{ push_menu }} t4s-lh-1 t4s-d-flex t4s-align-items-center"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="16" viewBox="0 0 30 16" fill="currentColor"><rect width="30" height="1.5"></rect><rect y="7" width="20" height="1.5"></rect><rect y="14" width="30" height="1.5"></rect></svg></a>
+  {%- endif -%}
+{%- else -%}
+  <a href="{{ routes.root_url }}" data-menu-drawer data-drawer-options='{ "id":"#t4s-menu-drawer" }' class="t4s-push-menu-btn {{ push_menu }} t4s-lh-1 t4s-d-flex t4s-align-items-center"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="16" viewBox="0 0 30 16" fill="currentColor"><rect width="30" height="1.5"></rect><rect y="7" width="20" height="1.5"></rect><rect y="14" width="30" height="1.5"></rect></svg></a>
+{%- endif -%}

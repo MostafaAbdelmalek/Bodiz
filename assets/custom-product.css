@@ -1,0 +1,95 @@
+@media screen and (max-width: 767px) {
+  .t4s-product__info-wrapper {
+    padding-left: 21px !important;
+  }
+  h1.product-title {
+    display: flex;
+    flex-direction: column;
+  }
+  h1 .first-part-title {
+    font-weight: 800;
+    font-size: 15px;
+  }
+  h1 .last-part-title {
+    font-weight: 800;
+    font-size: 42px;
+  }
+  .t4s-product__price-review .t4s-product-price {
+    font-weight: 700 !important;
+    font-size: 20px !important;
+    color: #f48580 !important;
+  }
+  .t4s-product-info__item.t4s-product__description {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 120%;
+  }
+  .t4s-product-form__buttons .t4s-quantity-wrapper {
+    border: solid 3px !important;
+    height: fit-content;
+  }
+  .t4s-product-form__buttons .t4s-quantity-wrapper .t4s-quantity-input {
+    font-weight: 800 !important;
+    font-size: 15px !important;
+  }
+  .t4s-product-form__buttons button {
+    margin-inline: auto;
+  }
+  .t4s-product-form__buttons .t4s-product-form__submit span,
+  .t4s-product-form__buttons
+    .shopify-payment-button
+    .shopify-payment-button__button,
+  .t4s-product-form__buttons button.t4s-pr__notify-stock {
+    font-weight: 800;
+    font-size: 16px;
+  }
+  section.t4s-accordion .t4s-container {
+    padding: 0 !important;
+  }
+  .t4s-tabs .t4s-tab-wrapper {
+    border-top: 3px solid;
+    margin-bottom: 0 !important;
+  }
+  .t4s-tabs .t4s-tab-wrapper:last-child {
+    border-bottom: 3px solid;
+  }
+  .t4s-type-accordion .t4s-accor-title {
+    background-color: transparent !important;
+  }
+  .t4s-tabs .t4s-tab-wrapper .t4s-accor-title span.t4s-accor-text {
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .t4s-tabs .t4s-tab-wrapper .t4s-accor-title span.t4s-accor-item-nav {
+    background-color: transparent;
+  }
+  .t4s-tabs .t4s-tab-wrapper .t4s-accor-title span.t4s-accor-item-nav::before,
+  .t4s-tabs .t4s-tab-wrapper .t4s-accor-title span.t4s-accor-item-nav::after {
+    background-color: black;
+  }
+  .t4s-tabs .t4s-tab-wrapper .t4s-tab-content {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 120%;
+    color: #000000;
+  }
+  .t4s-product-form__buttons .t4s-quantity-wrapper button{
+    top:-2px !important;
+  }
+  .custom-header-wrapper {
+      max-height: 52dvh !important;
+      min-height: auto !important;
+  }
+  .t4s-product-form__buttons .t4s-d-flex{
+    flex-direction: row;
+    align-items: center;
+  }
+  .t4s-product-form__buttons .t4s-quantity-wrapper{
+    flex:1
+  }
+  .t4s-product-form__buttons .t4s-product-form__submit{
+    flex:3;
+    margin-top:0 !important; 
+  }
+   
+}

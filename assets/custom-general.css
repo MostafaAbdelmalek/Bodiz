@@ -1,0 +1,100 @@
+@media screen and (max-width: 767px) {
+  header {
+    position: absolute !important;
+    top: 50px;
+    width: 100%;
+    z-index: 400;
+  }
+  header .t4s-header__wrapper {
+    background-color: transparent !important;
+  }
+  .custom-header-wrapper {
+     max-height: 60dvh;
+    padding: 0 !important;
+  }
+  .t4s-product-info .t4s-product-title{
+      letter-spacing: -0.3px !important;
+      font-weight: 800 !important;
+      font-size: 20px !important;
+  }
+  .t4s-product-info .t4s-product-price{
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    color: #F48580 !important;
+  }
+  .t4s-product-info .t4s-product-btns .t4s-pr-item-btn{
+    background-color: transparent;
+    color: black;
+    border: 2px solid;
+    padding: 5px 20px !important;
+    }
+  .t4s-product-info .t4s-product-btns .t4s-pr-item-btn .t4s-text-pr{
+    font-weight: 800;
+    font-size: 15px;
+  }
+  .t4s-single-product-badge {
+    top: 70px !important
+  }
+  footer#t4s-footer section#shopify-section-footer .t4s_nt_se_footer {
+    background-color: transparent;
+  }
+  footer#t4s-footer section#shopify-section-footer .t4s-container {
+    padding: 0;
+  }
+  footer#t4s-footer
+    section#shopify-section-footer
+    .t4s_nt_se_footer
+    .t4s-custom-col {
+    border-top: 3px solid #000;
+    margin-top: 0;
+  }
+  footer#t4s-footer section#shopify-section-footer .t4s-footer-heading {
+    margin-bottom: 6px;
+  }
+  footer#t4s-footer
+    section#shopify-section-footer
+    .t4s_nt_se_footer
+    .t4s-custom-col:last-child {
+    border-bottom: 3px solid #000;
+  }
+  footer#t4s-footer
+    section#shopify-section-footer
+    .t4s-container
+    .t4s-col-heading,
+  .t4s-footer-content {
+    padding: 6px 0 0 10px;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  footer#t4s-footer
+    section#shopify-section-footer
+    .t4s-container
+    .t4s-footer-collapse-icon {
+    width: 36px;
+    height: 36px;
+  }
+  footer#t4s-footer
+    section#shopify-section-footer
+    .t4s-container
+    .t4s-footer-collapse-icon::before,
+  footer#t4s-footer
+    section#shopify-section-footer
+    .t4s-container
+    .t4s-footer-collapse-icon::after {
+    background-color: #000;
+  }
+  footer#t4s-footer
+    section#shopify-section-footer
+    .t4s-container
+    .t4s-footer-collapse-icon::before {
+    width: 15px;
+    height: 2px;
+  }
+  footer#t4s-footer
+    section#shopify-section-footer
+    .t4s-container
+    .t4s-footer-collapse-icon::after {
+    width: 2px;
+    height: 15px;
+  }
+}
